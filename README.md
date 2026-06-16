@@ -1,8 +1,8 @@
-# 📱 Organizador Full Stack
+# 📱 Organize-se
 
 ## Sobre o Projeto
 
-O Organizador Full Stack é um aplicativo de produtividade desenvolvido para centralizar diferentes momentos da rotina do usuário em uma única plataforma.
+O Organize-se é um aplicativo de produtividade desenvolvido para centralizar diferentes momentos da rotina do usuário em uma única plataforma.
 
 A proposta é oferecer uma solução prática para gerenciamento de tarefas, compromissos, listas de compras e controle de medicamentos, reduzindo a necessidade de utilizar diversos aplicativos separados para cada atividade.
 
